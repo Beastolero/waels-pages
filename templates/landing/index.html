@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metra — Quantities you can trace</title>
+<meta name="description" content="Metra reads construction drawings, builds a traceable model, and turns it into exact quantities and supplier orders. Every number points back to the line it came from.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-60%20-140%20686%20686%22%3E%3Crect%20x%3D%22-60%22%20y%3D%22-140%22%20width%3D%22686%22%20height%3D%22686%22%20rx%3D%2290%22%20fill%3D%22%230b1460%22/%3E%3Cpolygon%20points%3D%220%2C154%2086%2C0%20170%2C0%20283%2C196%20396%2C0%20480%2C0%20566%2C154%20566%2C404%20484%2C404%20407%2C265%20498%2C265%20454%2C183%20517%2C82%20424%2C82%20283%2C327%20142%2C82%2049%2C82%20112%2C183%2068%2C265%20159%2C265%2082%2C404%200%2C404%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="planimeter.css?v=2">
+<link rel="stylesheet" href="styles.css?v=29">
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-art" aria-hidden="true"><div class="art" style="background-image:url('assets/hero-1920.webp'); background-image:image-set(url('assets/hero-1920.webp') 1x, url('assets/hero.webp') 2x)"></div></div>
+
+  <nav class="nav">
+    <a class="brand" href="#top" aria-label="Metra home"><svg class="mark" viewBox="0 0 566 404" aria-hidden="true"><polygon points="0,154 86,0 170,0 283,196 396,0 480,0 566,154 566,404 484,404 407,265 498,265 454,183 517,82 424,82 283,327 142,82 49,82 112,183 68,265 159,265 82,404 0,404" fill="currentColor"/></svg><span>Metra</span></a>
+    <ul class="nav-links">
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#watch">Demo</a></li>
+      <li><a href="#accuracy">Accuracy</a></li>
+      <li><a href="#order">Ordering</a></li>
+    </ul>
+    <a class="btn-sq" href="https://stoa-takeoff.vercel.app">Live demo <span class="arw" aria-hidden="true"><i>↗</i></span></a>
+  </nav>
+
+  <div class="hero-copy wrap">
+    <h1>Quantities you can<br><em>trace to the line.</em></h1>
+    <p class="lede">Ask your drawing anything you need to order. Metra counts and measures it in seconds, and every number links to the element it came from.</p>
+    <div class="hero-actions">
+      <a class="btn-sq cobalt" href="https://stoa-takeoff.vercel.app">Try the live demo <span class="arw" aria-hidden="true"><i>↗</i></span></a>
+      <a class="btn-sq paper btn-play" href="https://www.youtube.com/watch?v=-az_4oq-mMA" target="_blank" rel="noopener"><b>Watch the demo</b> <span aria-hidden="true">▶</span></a>
+    </div>
+  </div>
+
+  <figure class="hero-shot">
+    <video class="lazy-vid" data-src="assets/vid-hero.mp4" poster="assets/vid-hero.webp" width="1600" height="1000" muted loop playsinline preload="none" aria-label="Metra answering “How many doors?”: 36 doors at 100% confidence, the calculation opens, and every door lights up on the plan" data-src-small="assets/vid-phone.mp4" data-poster-small="assets/vid-phone.webp"></video>
+  </figure>
+</header>
+
+<section class="formats" aria-label="File formats">
+  <div class="wrap format-cards">
+    <div class="fc"><span class="mono-label">Reads</span><b>DXF</b></div>
+    <div class="fc"><span class="mono-label">Reads</span><b>IFC</b></div>
+    <div class="fc"><span class="mono-label">Reads</span><b>PDF</b></div>
+    <div class="fc"><span class="mono-label">Reads</span><b>Scanned plans</b></div>
+    <div class="fc"><span class="mono-label">Imports</span><b>Price lists</b></div>
+    <div class="fc"><span class="mono-label">Writes</span><b>CSV</b></div>
+    <div class="fc"><span class="mono-label">Writes</span><b>Supplier PDF</b></div>
+    <div class="fc"><span class="mono-label">Estimates</span><b>CO₂ footprint</b></div>
+  </div>
+</section>
+
+<main>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="head-split">
+      <div>
+        <p class="tag"><span>01</span>How it works</p>
+        <h2>From a sheet of lines<br>to an order you can sign.</h2>
+      </div>
+    </div>
+
+    <figure class="fig iso" data-theme="light" id="anatomy">
+      <div class="fig-corner tl">Fig. 02</div>
+      <div class="fig-corner tr">Polar planimeter</div>
+      <div class="iso-stage" tabindex="0" role="slider" aria-label="Planimeter: move the pointer or use the arrow keys to trace the room outline corner by corner" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+      <div class="fig-corner bl">Hover to trace</div>
+      <div class="fig-corner br" data-readout>wheel 0.00 m²</div>
+    </figure>
+    <div class="fig-legend">
+      <p>A planimeter measures area by tracing an outline. One lap of room 2.05 reads 18.36 m², the same area Metra computes from the drawing.</p>
+    </div>
+    <ol class="steps-row">
+      <li><span class="n">01</span><b>Read the drawing</b><p>DXF layers, IFC quantities, or detected symbols on a scan.</p></li>
+      <li><span class="n">02</span><b>Build the model</b><p>Every room, door and fixture gets a polygon, a source and a confidence.</p></li>
+      <li><span class="n">03</span><b>Measure</b><p>Code computes areas, lengths and counts, and records each step.</p></li>
+      <li><span class="n">04</span><b>Order</b><p>Quantities meet your supplier's price list, with waste and sale units.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ TRACEABILITY ============ -->
+<section class="section band" id="trace">
+  <div class="wrap band-grid">
+    <figure class="shot-card">
+<video class="lazy-vid" data-src="assets/vid-trace.mp4" poster="assets/vid-trace.webp" width="600" height="1100" muted loop playsinline preload="none" aria-label="The Ask panel: the question is read as a count of doors, the steps run against the DXF, and the answer is 36"></video>
+    </figure>
+    <div class="band-copy">
+      <p class="tag on-dark"><span>02</span>Traceability</p>
+      <h2>The language model asks.<br><em>The engine answers.</em></h2>
+      <p>Plain questions are answered by code, with no model call. Anything else, Claude turns into a query, and code still does the maths. Every step is recorded, and anything uncertain is flagged.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEMO ============ -->
+<section class="section" id="watch">
+  <div class="wrap">
+    <div class="why">
+      <div class="why-media">
+        <video src="assets/walkthrough.mp4" poster="assets/walkthrough-poster.webp" muted loop playsinline preload="metadata" aria-label="One-minute walkthrough: room finishes to a priced order in Metra"></video>
+        <button class="play-toggle" type="button" aria-label="Pause video">❚❚</button>
+      </div>
+      <div class="why-copy">
+        <p class="tag on-dark"><span>▶</span>Demo · 1 minute</p>
+        <h2>Room finishes to a<br><em>priced order.</em></h2>
+        <p>Pick a room, tick its finishes, check how each quantity was measured, then price it from your supplier's list. If the drawing changes, the stale line is blocked.</p>
+        <a class="btn-sq paper btn-play" href="https://www.youtube.com/watch?v=-az_4oq-mMA" target="_blank" rel="noopener"><b>Watch the full demo</b> <span aria-hidden="true">▶</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACCURACY ============ -->
+<section class="section tech" id="accuracy">
+  <div class="cross c1" aria-hidden="true"></div><div class="cross c2" aria-hidden="true"></div><div class="cross c3" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="head-split">
+      <div>
+        <p class="tag"><span>03</span>Accuracy</p>
+        <h2>Measured on 126,208<br>benchmark questions.</h2>
+      </div>
+      <p class="aside">Counts must be exact. Areas, lengths and volumes must land within 2%.</p>
+    </div>
+
+    <div class="stats">
+      <article class="stat">
+        <p class="mono-label">[01] Layered CAD · DXF</p>
+        <p class="num">99.3<span>%</span></p>
+        <p class="sub">40-drawing sample of 37,584 questions</p>
+        <div class="bar"><i style="--v:.993"></i></div>
+      </article>
+      <article class="stat">
+        <p class="mono-label">[02] BIM · IFC</p>
+        <p class="num">99.5<span>%</span></p>
+        <p class="sub">3,062 questions</p>
+        <div class="bar"><i style="--v:.995"></i></div>
+      </article>
+      <article class="stat">
+        <p class="mono-label">[03] Scanned plans · held-out</p>
+        <p class="num">79.2<span>%</span></p>
+        <p class="sub">6,796 questions on 387 held-out test plans</p>
+        <div class="bar"><i style="--v:.792"></i></div>
+      </article>
+      <article class="stat">
+        <p class="mono-label">[04] Challenge sheets</p>
+        <p class="num">✓</p>
+        <p class="sub">No answer key: checked by hand against overlays</p>
+        <div class="bar"><i style="--v:1"></i></div>
+      </article>
+    </div>
+    <p class="footnote">Doors and windows on scans are still the hard part, so every low-confidence detection is flagged, not guessed.</p>
+  </div>
+</section>
+
+<!-- ============ ORDERING ============ -->
+<section class="section" id="order">
+  <div class="wrap">
+    <div class="head-split">
+      <div>
+        <p class="tag"><span>04</span>Ordering</p>
+        <h2>From measured area<br>to a priced order.</h2>
+      </div>
+      <p class="aside">Import your supplier’s price list as it is, CSV or Excel. Metra suggests a product for each line and converts to boxes and packs.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card"><span class="cb tl"></span><span class="cb tr"></span><span class="cb bl"></span><span class="cb br"></span>
+        <div class="card-shot"><video class="lazy-vid" data-src="assets/vid-order.mp4" poster="assets/vid-order.webp" width="1300" height="760" muted loop playsinline preload="none" aria-label="Apartment A measured at 80.34 square metres becomes an order line; with 10% waste and a floor tile chosen it prices at 62 boxes, 2,473.80 euros"></video></div>
+        <h3>Measured area in, boxes and price out</h3>
+        <p>Apartment A measures 80.34 m². With 10% waste and a floor tile chosen, the line becomes 62 boxes, €2,473.80.</p>
+      </article>
+      <article class="card"><span class="cb tl"></span><span class="cb tr"></span><span class="cb bl"></span><span class="cb br"></span>
+        <div class="card-shot"><video class="lazy-vid" data-src="assets/vid-review.mp4" poster="assets/vid-review.webp" width="780" height="900" muted loop playsinline preload="none" aria-label="The review inbox on a phone: scrolling the open issues, then opening an auto-classified bathroom on the plan with its classification question"></video></div>
+        <h3>Doubts wait for a decision</h3>
+        <p>Uncertain classifications wait here instead of reaching an order. Each decision becomes a rule for the next drawing.</p>
+      </article>
+      <article class="card"><span class="cb tl"></span><span class="cb tr"></span><span class="cb bl"></span><span class="cb br"></span>
+        <div class="card-shot"><video class="lazy-vid" data-src="assets/vid-3d.mp4" poster="assets/vid-3d.webp" width="960" height="840" muted loop playsinline preload="none" aria-label="The 3D model extruded from the plan, orbiting"></video></div>
+        <h3>A 3D read of the plan</h3>
+        <p>Wall heights stay marked as assumed until you set them.</p>
+      </article>
+      <article class="card phone-card"><span class="cb tl"></span><span class="cb tr"></span><span class="cb bl"></span><span class="cb br"></span>
+        <div class="card-shot"><video class="lazy-vid" data-src="assets/vid-phone.mp4" poster="assets/vid-phone.webp" width="586" height="1268" muted loop playsinline preload="none" aria-label="Metra on a phone: asking how many toilets, answer 4, shown on the plan"></video></div>
+        <h3>Works on site</h3>
+        <p>Ask on site and see the answer on the plan.</p>
+      </article>
+    </div>
+    <article class="carbon"><span class="cb tl"></span><span class="cb tr"></span><span class="cb bl"></span><span class="cb br"></span>
+      <div class="carbon-copy">
+        <h3>And its carbon footprint</h3>
+        <p>Every order line carries its CO₂, from the product’s own EPD or Finland’s national CO2data database. It’s frozen when you confirm the order and printed in the supplier PDF.</p>
+      </div>
+      <figure class="carbon-trace" aria-label="Carbon estimate for a sample apartment floor, from its measured quantities">
+        <p class="ct-k">Sample apartment floor · measured quantities</p>
+        <p class="ct-big">10.76 <span>t CO₂e</span></p>
+        <ol>
+          <li><code>2.91 t</code> plasterboard, room walls · 1,010.6 m²</li>
+          <li><code>2.90 t</code> parquet, other rooms · 317.4 m²</li>
+          <li><code>1.76 t</code> windows, triple-glazed · 17 pcs</li>
+          <li><code>1.46 t</code> ceramic wall tile, wet rooms · 107.3 m²</li>
+          <li><code>1.74 t</code> doors, floor tile, toilets, basins, showers</li>
+        </ol>
+        <p class="ct-flag">⚑ Typical materials until you pick products · structure and services not included</p>
+      </figure>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section cta" id="demo">
+  <div class="wrap cta-inner">
+    <h2>Ask a drawing.<br><em>Check every number.</em></h2>
+    <p>19 real drawings are ready to try: Swiss apartments, BIM models, US and UK CAD prints, and Finnish scans.</p>
+    <div class="hero-actions center">
+      <!-- TODO: point at the real booking link -->
+      <a class="btn btn-cobalt" href="https://stoa-takeoff.vercel.app">Try the live demo <span class="arw" aria-hidden="true"><i>↗</i></span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <canvas class="paint" id="foot-paint" aria-hidden="true"></canvas>
+  <div class="art" style="background-image:url('assets/footer-1920.webp'); background-image:image-set(url('assets/footer-1920.webp') 1x, url('assets/footer.webp') 2x)" aria-hidden="true"></div>
+  <div class="foot-alt" aria-hidden="true"><b></b><i></i><span></span></div>
+  <div class="foot-frame">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="foot-logo fr" style="--d:140" href="#top" aria-label="Metra home"><svg class="foot-mark" viewBox="0 0 566 404" aria-hidden="true"><polygon points="0,154 86,0 170,0 283,196 396,0 480,0 566,154 566,404 484,404 407,265 498,265 454,183 517,82 424,82 283,327 142,82 49,82 112,183 68,265 159,265 82,404 0,404" fill="currentColor"/></svg><span>Metra</span></a>
+        <p class="foot-tag fr" style="--d:230">Exact, traceable quantities from construction drawings.</p>
+      </div>
+      <nav class="foot-col" aria-label="Product">
+        <h3 class="fr" style="--d:260">Product</h3>
+        <ul>
+          <li class="fr" style="--d:330"><a class="foot-link" href="#how">How it works</a></li>
+          <li class="fr" style="--d:385"><a class="foot-link" href="#watch">Demo <span class="foot-badge">1 min</span></a></li>
+          <li class="fr" style="--d:440"><a class="foot-link" href="#accuracy">Accuracy</a></li>
+          <li class="fr" style="--d:495"><a class="foot-link" href="#order">Ordering</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Project">
+        <h3 class="fr" style="--d:370">Project</h3>
+        <ul>
+          <li class="fr" style="--d:440"><a class="foot-link" href="https://stoa-takeoff.vercel.app">Live demo</a></li>
+          <li class="fr" style="--d:495"><a class="foot-link" href="https://github.com/easyiowa/stoa-takeoff">Code on GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-bar fr" style="--d:1250">
+      <p>© 2026 Metra. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="planimeter.js?v=5"></script>
+<script src="main.js?v=24"></script>
+</body>
+</html>
