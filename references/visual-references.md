@@ -13,3 +13,7 @@ Use these screenshots to study composition, typography, color, and illustration.
 
 - [Muted landscape hero](images/workflow-agents-hero-muted.png) builds mountains and trees from characters and keeps the center open for the headline and call to action.
 - [Color landscape hero](images/workflow-agents-hero-color.png) shows the same composition with blue mountains, green trees, and orange sky accents.
+
+## Aureon finance
+
+- [Finance design board](images/aureon-finance-design-board.png) pairs a dark portfolio dashboard with classical paintings, editorial serif typography, and gold motifs across a grid of rounded panels.
