@@ -21,6 +21,8 @@ Ask for all of these in one go:
 
 After they answer, restate in 3 to 5 lines what you'll take from each reference, then start. If a reference conflicts with the defaults here, the reference wins.
 
+See [visual references](references/visual-references.md) for examples of cobalt-and-cream layouts and character-based landscape heroes.
+
 ## Then build in this order
 
 1. **Read the real material.** Pull claims, numbers and feature names from the codebase or README. Write down where each number comes from; a number without a source is cut.
